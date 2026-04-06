@@ -19,9 +19,7 @@
 | :--- | :--- |
 | **W, A, S, D** | Bergerak |
 | **F** | Serangan Melee (Dekat) |
-| **G** | Serangan Ranged (Jarak Jauh) |
-| **H** | Bertahan (Defend) |
-| **J** | Jurus Spesial (AoE) |
+| **G** | Serangan Ranged (Jarak Jauh) | |
 | **E** | Interaksi dengan NPC |
 | **ESC** | Pause Game |
 | **Space** | Start Game (Menu) |
